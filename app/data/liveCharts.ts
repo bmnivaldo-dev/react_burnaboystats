@@ -592,12 +592,6 @@ export const liveCharts: LiveRelease[] = [
             "movement": -19
           },
           {
-            "country": "NL",
-            "name": "Netherlands",
-            "position": 42,
-            "movement": -2
-          },
-          {
             "country": "BE",
             "name": "Belgium",
             "position": 43,
@@ -614,6 +608,12 @@ export const liveCharts: LiveRelease[] = [
             "name": "Bahrain",
             "position": 45,
             "movement": 41
+          },
+          {
+            "country": "NL",
+            "name": "Netherlands",
+            "position": 50,
+            "movement": -8
           },
           {
             "country": "OM",
@@ -671,16 +671,16 @@ export const liveCharts: LiveRelease[] = [
             "movement": 27
           },
           {
+            "country": "NO",
+            "name": "Norway",
+            "position": 75,
+            "movement": -20
+          },
+          {
             "country": "SE",
             "name": "Sweden",
             "position": 75,
             "movement": -17
-          },
-          {
-            "country": "ES",
-            "name": "Spain",
-            "position": 76,
-            "movement": 2
           },
           {
             "country": "PL",
@@ -689,16 +689,10 @@ export const liveCharts: LiveRelease[] = [
             "movement": 4
           },
           {
-            "country": "NO",
-            "name": "Norway",
-            "position": 81,
-            "movement": -24
-          },
-          {
-            "country": "UK",
-            "name": "United Kingdom",
-            "position": 81,
-            "movement": -7
+            "country": "ES",
+            "name": "Spain",
+            "position": 88,
+            "movement": 3
           },
           {
             "country": "SK",
@@ -707,16 +701,10 @@ export const liveCharts: LiveRelease[] = [
             "movement": -7
           },
           {
-            "country": "BR",
-            "name": "Brazil",
-            "position": 93,
-            "movement": 7
-          },
-          {
-            "country": "DE",
-            "name": "Germany",
-            "position": 98,
-            "movement": -23
+            "country": "UK",
+            "name": "United Kingdom",
+            "position": 96,
+            "movement": -16
           },
           {
             "country": "IE",
@@ -725,10 +713,22 @@ export const liveCharts: LiveRelease[] = [
             "movement": -18
           },
           {
+            "country": "DE",
+            "name": "Germany",
+            "position": 100,
+            "movement": -27
+          },
+          {
             "country": "AT",
             "name": "Austria",
             "position": 106,
             "movement": -23
+          },
+          {
+            "country": "BR",
+            "name": "Brazil",
+            "position": 106,
+            "movement": 6
           },
           {
             "country": "UA",
@@ -741,12 +741,6 @@ export const liveCharts: LiveRelease[] = [
             "name": "Malta",
             "position": 114,
             "movement": -55
-          },
-          {
-            "country": "FR",
-            "name": "France",
-            "position": 120,
-            "movement": 1
           },
           {
             "country": "FI",
@@ -779,6 +773,12 @@ export const liveCharts: LiveRelease[] = [
             "name": "Czech Republic",
             "position": 143,
             "movement": -30
+          },
+          {
+            "country": "FR",
+            "name": "France",
+            "position": 146,
+            "movement": 4
           },
           {
             "country": "KG",
@@ -1010,170 +1010,6 @@ export const liveCharts: LiveRelease[] = [
         ]
       },
       {
-        "platform": "Deezer",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "TR",
-            "name": "Turkey",
-            "position": 5,
-            "movement": 1
-          },
-          {
-            "country": "NL",
-            "name": "Netherlands",
-            "position": 13,
-            "movement": 3
-          },
-          {
-            "country": "PL",
-            "name": "Poland",
-            "position": 13,
-            "movement": 6
-          },
-          {
-            "country": "ES",
-            "name": "Spain",
-            "position": 13,
-            "movement": 4
-          },
-          {
-            "country": "BE",
-            "name": "Belgium",
-            "position": 14,
-            "movement": 4
-          },
-          {
-            "country": "AE",
-            "name": "United Arab Emirates",
-            "position": 16,
-            "movement": -5
-          },
-          {
-            "country": "CO",
-            "name": "Colombia",
-            "position": 18,
-            "movement": 12
-          },
-          {
-            "country": "BG",
-            "name": "Bulgaria",
-            "position": 21,
-            "movement": 21
-          },
-          {
-            "country": "FR",
-            "name": "France",
-            "position": 21,
-            "movement": 7
-          },
-          {
-            "country": "CH",
-            "name": "Switzerland",
-            "position": 21,
-            "movement": 14
-          },
-          {
-            "country": "PT",
-            "name": "Portugal",
-            "position": 22,
-            "movement": 36
-          },
-          {
-            "country": "DE",
-            "name": "Germany",
-            "position": 25,
-            "movement": 3
-          },
-          {
-            "country": "IT",
-            "name": "Italy",
-            "position": 33,
-            "movement": 26
-          },
-          {
-            "country": "PH",
-            "name": "Philippines",
-            "position": 38,
-            "movement": -12
-          },
-          {
-            "country": "PY",
-            "name": "Paraguay",
-            "position": 41,
-            "movement": null,
-            "status": "new"
-          },
-          {
-            "country": "SK",
-            "name": "Slovakia",
-            "position": 46,
-            "movement": 39
-          },
-          {
-            "country": "UA",
-            "name": "Ukraine",
-            "position": 51,
-            "movement": 31
-          },
-          {
-            "country": "UK",
-            "name": "United Kingdom",
-            "position": 51,
-            "movement": -1
-          },
-          {
-            "country": "GT",
-            "name": "Guatemala",
-            "position": 52,
-            "movement": 6
-          },
-          {
-            "country": "IL",
-            "name": "Israel",
-            "position": 53,
-            "movement": 2
-          },
-          {
-            "country": "IE",
-            "name": "Ireland",
-            "position": 55,
-            "movement": -3
-          },
-          {
-            "country": "ZA",
-            "name": "South Africa",
-            "position": 61,
-            "movement": -14
-          },
-          {
-            "country": "AT",
-            "name": "Austria",
-            "position": 66,
-            "movement": -11
-          },
-          {
-            "country": "HR",
-            "name": "Croatia",
-            "position": 66,
-            "movement": -7
-          },
-          {
-            "country": "SI",
-            "name": "Slovenia",
-            "position": 67,
-            "movement": null,
-            "status": "new"
-          },
-          {
-            "country": "DK",
-            "name": "Denmark",
-            "position": 97,
-            "movement": -44
-          }
-        ]
-      },
-      {
         "platform": "Shazam",
         "numberOnes": 0,
         "entries": [
@@ -1184,136 +1020,284 @@ export const liveCharts: LiveRelease[] = [
             "movement": 0
           },
           {
-            "country": "DK",
-            "name": "Denmark",
-            "position": 52,
-            "movement": -3
-          },
-          {
             "country": "UK",
             "name": "United Kingdom",
-            "position": 54,
-            "movement": 0
+            "position": 53,
+            "movement": 1
+          },
+          {
+            "country": "DK",
+            "name": "Denmark",
+            "position": 55,
+            "movement": -3
           },
           {
             "country": "IE",
             "name": "Ireland",
-            "position": 75,
-            "movement": 10
+            "position": 73,
+            "movement": 2
           },
           {
             "country": "RU",
             "name": "Russia",
-            "position": 77,
-            "movement": 3
+            "position": 78,
+            "movement": -1
           },
           {
             "country": "HU",
             "name": "Hungary",
-            "position": 82,
-            "movement": 4
+            "position": 85,
+            "movement": -3
           },
           {
             "country": "GR",
             "name": "Greece",
             "position": 86,
-            "movement": -5
+            "movement": 0
           },
           {
             "country": "AT",
             "name": "Austria",
-            "position": 88,
-            "movement": -6
-          },
-          {
-            "country": "CA",
-            "name": "Canada",
-            "position": 101,
-            "movement": 2
+            "position": 93,
+            "movement": -5
           },
           {
             "country": "HR",
             "name": "Croatia",
-            "position": 114,
-            "movement": -3
+            "position": 104,
+            "movement": 10
           },
           {
-            "country": "BG",
-            "name": "Bulgaria",
-            "position": 124,
-            "movement": -11
-          },
-          {
-            "country": "BE",
-            "name": "Belgium",
-            "position": 128,
-            "movement": 8
+            "country": "CA",
+            "name": "Canada",
+            "position": 109,
+            "movement": -8
           },
           {
             "country": "AE",
             "name": "United Arab Emirates",
-            "position": 132,
-            "movement": -4
+            "position": 124,
+            "movement": 8
           },
           {
-            "country": "RO",
-            "name": "Romania",
-            "position": 139,
+            "country": "WW",
+            "name": "Worldwide",
+            "position": 124,
+            "movement": 18
+          },
+          {
+            "country": "BG",
+            "name": "Bulgaria",
+            "position": 125,
+            "movement": -1
+          },
+          {
+            "country": "BE",
+            "name": "Belgium",
+            "position": 127,
             "movement": 1
           },
           {
             "country": "UA",
             "name": "Ukraine",
-            "position": 140,
-            "movement": -5
+            "position": 128,
+            "movement": 12
           },
           {
-            "country": "WW",
-            "name": "Worldwide",
-            "position": 142,
-            "movement": -4
-          },
-          {
-            "country": "CH",
-            "name": "Switzerland",
-            "position": 147,
-            "movement": -6
-          },
-          {
-            "country": "PT",
-            "name": "Portugal",
-            "position": 148,
-            "movement": -9
+            "country": "RO",
+            "name": "Romania",
+            "position": 139,
+            "movement": 0
           },
           {
             "country": "DE",
             "name": "Germany",
-            "position": 150,
-            "movement": 8
+            "position": 140,
+            "movement": 10
           },
           {
-            "country": "BY",
-            "name": "Belarus",
-            "position": 167,
-            "movement": 10
+            "country": "CH",
+            "name": "Switzerland",
+            "position": 140,
+            "movement": 7
           },
           {
             "country": "SE",
             "name": "Sweden",
-            "position": 168,
-            "movement": -25
+            "position": 151,
+            "movement": 17
+          },
+          {
+            "country": "PT",
+            "name": "Portugal",
+            "position": 159,
+            "movement": -11
           },
           {
             "country": "NL",
             "name": "Netherlands",
-            "position": 171,
+            "position": 162,
+            "movement": 9
+          },
+          {
+            "country": "BY",
+            "name": "Belarus",
+            "position": 163,
             "movement": 4
           },
           {
-            "country": "NO",
-            "name": "Norway",
-            "position": 197,
-            "movement": -20
+            "country": "IT",
+            "name": "Italy",
+            "position": 165,
+            "movement": null,
+            "status": "new"
+          }
+        ]
+      },
+      {
+        "platform": "Deezer",
+        "numberOnes": 0,
+        "entries": [
+          {
+            "country": "ES",
+            "name": "Spain",
+            "position": 6,
+            "movement": 7
+          },
+          {
+            "country": "TR",
+            "name": "Turkey",
+            "position": 10,
+            "movement": -5
+          },
+          {
+            "country": "BE",
+            "name": "Belgium",
+            "position": 16,
+            "movement": -2
+          },
+          {
+            "country": "NL",
+            "name": "Netherlands",
+            "position": 16,
+            "movement": -3
+          },
+          {
+            "country": "PL",
+            "name": "Poland",
+            "position": 18,
+            "movement": -5
+          },
+          {
+            "country": "AE",
+            "name": "United Arab Emirates",
+            "position": 18,
+            "movement": -2
+          },
+          {
+            "country": "ZA",
+            "name": "South Africa",
+            "position": 21,
+            "movement": 40
+          },
+          {
+            "country": "CO",
+            "name": "Colombia",
+            "position": 22,
+            "movement": -4
+          },
+          {
+            "country": "FR",
+            "name": "France",
+            "position": 22,
+            "movement": -1
+          },
+          {
+            "country": "RO",
+            "name": "Romania",
+            "position": 27,
+            "movement": null,
+            "status": "new"
+          },
+          {
+            "country": "PT",
+            "name": "Portugal",
+            "position": 40,
+            "movement": -18
+          },
+          {
+            "country": "AU",
+            "name": "Australia",
+            "position": 46,
+            "movement": null,
+            "status": "new"
+          },
+          {
+            "country": "IT",
+            "name": "Italy",
+            "position": 49,
+            "movement": -16
+          },
+          {
+            "country": "BG",
+            "name": "Bulgaria",
+            "position": 53,
+            "movement": -32
+          },
+          {
+            "country": "CZ",
+            "name": "Czech Republic",
+            "position": 55,
+            "movement": null,
+            "status": "new"
+          },
+          {
+            "country": "GT",
+            "name": "Guatemala",
+            "position": 60,
+            "movement": -8
+          },
+          {
+            "country": "CH",
+            "name": "Switzerland",
+            "position": 65,
+            "movement": -44
+          },
+          {
+            "country": "AT",
+            "name": "Austria",
+            "position": 66,
+            "movement": 0
+          },
+          {
+            "country": "UA",
+            "name": "Ukraine",
+            "position": 68,
+            "movement": -17
+          },
+          {
+            "country": "HR",
+            "name": "Croatia",
+            "position": 74,
+            "movement": -8
+          },
+          {
+            "country": "DE",
+            "name": "Germany",
+            "position": 76,
+            "movement": -51
+          },
+          {
+            "country": "UK",
+            "name": "United Kingdom",
+            "position": 80,
+            "movement": -29
+          },
+          {
+            "country": "PY",
+            "name": "Paraguay",
+            "position": 98,
+            "movement": -57
           }
         ]
       },
@@ -1322,111 +1306,124 @@ export const liveCharts: LiveRelease[] = [
         "numberOnes": 0,
         "entries": [
           {
-            "country": "SE",
-            "name": "Sweden",
-            "position": 12,
+            "country": "DK",
+            "name": "Denmark",
+            "position": 17,
             "movement": -8
           },
           {
-            "country": "GR",
-            "name": "Greece",
-            "position": 25,
-            "movement": null,
-            "status": "new"
+            "country": "LU",
+            "name": "Luxembourg",
+            "position": 19,
+            "movement": 1
           },
           {
-            "country": "NO",
-            "name": "Norway",
-            "position": 28,
-            "movement": -22
-          },
-          {
-            "country": "BE",
-            "name": "Belgium",
-            "position": 30,
-            "movement": 6
-          },
-          {
-            "country": "BN",
-            "name": "Brunei Darussalam",
-            "position": 32,
-            "movement": -10
-          },
-          {
-            "country": "CZ",
-            "name": "Czech Republic",
-            "position": 35,
-            "movement": null,
-            "status": "new"
+            "country": "CH",
+            "name": "Switzerland",
+            "position": 20,
+            "movement": 3
           },
           {
             "country": "UK",
             "name": "United Kingdom",
-            "position": 40,
+            "position": 37,
             "movement": -11
           },
           {
-            "country": "ES",
-            "name": "Spain",
-            "position": 42,
-            "movement": null,
-            "status": "new"
+            "country": "BN",
+            "name": "Brunei Darussalam",
+            "position": 38,
+            "movement": -14
           },
           {
             "country": "BM",
             "name": "Bermuda",
             "position": 47,
-            "movement": -3
+            "movement": -1
+          },
+          {
+            "country": "PT",
+            "name": "Portugal",
+            "position": 55,
+            "movement": null,
+            "status": "new"
           },
           {
             "country": "DE",
             "name": "Germany",
-            "position": 51,
-            "movement": -8
+            "position": 63,
+            "movement": -30
           },
           {
-            "country": "CH",
-            "name": "Switzerland",
-            "position": 53,
-            "movement": -33
-          },
-          {
-            "country": "CA",
-            "name": "Canada",
-            "position": 59,
-            "movement": 31
-          },
-          {
-            "country": "CO",
-            "name": "Colombia",
-            "position": 62,
+            "country": "CZ",
+            "name": "Czech Republic",
+            "position": 64,
             "movement": null,
             "status": "new"
           },
           {
-            "country": "DK",
-            "name": "Denmark",
-            "position": 69,
-            "movement": -58
+            "country": "AU",
+            "name": "Australia",
+            "position": 68,
+            "movement": null,
+            "status": "new"
+          },
+          {
+            "country": "GR",
+            "name": "Greece",
+            "position": 87,
+            "movement": null,
+            "status": "new"
           },
           {
             "country": "BY",
             "name": "Belarus",
-            "position": 86,
-            "movement": -24
+            "position": 89,
+            "movement": -20
           },
           {
-            "country": "IE",
-            "name": "Ireland",
-            "position": 127,
+            "country": "NO",
+            "name": "Norway",
+            "position": 93,
+            "movement": -82
+          },
+          {
+            "country": "CA",
+            "name": "Canada",
+            "position": 95,
+            "movement": -41
+          },
+          {
+            "country": "MX",
+            "name": "Mexico",
+            "position": 96,
             "movement": null,
             "status": "new"
           },
           {
-            "country": "FR",
-            "name": "France",
-            "position": 149,
-            "movement": -130
+            "country": "BE",
+            "name": "Belgium",
+            "position": 123,
+            "movement": -75
+          },
+          {
+            "country": "SE",
+            "name": "Sweden",
+            "position": 127,
+            "movement": -117
+          },
+          {
+            "country": "CO",
+            "name": "Colombia",
+            "position": 160,
+            "movement": null,
+            "status": "new"
+          },
+          {
+            "country": "ES",
+            "name": "Spain",
+            "position": 171,
+            "movement": -165
           }
         ]
       }
@@ -1749,8 +1746,8 @@ export const liveCharts: LiveRelease[] = [
           {
             "country": "NA",
             "name": "Namibia",
-            "position": 43,
-            "movement": -2
+            "position": 45,
+            "movement": -4
           },
           {
             "country": "GH",
@@ -1767,14 +1764,14 @@ export const liveCharts: LiveRelease[] = [
           {
             "country": "BW",
             "name": "Botswana",
-            "position": 65,
-            "movement": 0
+            "position": 67,
+            "movement": -2
           },
           {
             "country": "NG",
             "name": "Nigeria",
-            "position": 170,
-            "movement": -13
+            "position": 159,
+            "movement": 6
           }
         ]
       }
@@ -1885,15 +1882,15 @@ export const liveCharts: LiveRelease[] = [
           {
             "country": "NG",
             "name": "Nigeria",
-            "position": 27,
+            "position": 46,
             "movement": null,
             "status": "new"
           },
           {
             "country": "SZ",
             "name": "Swaziland",
-            "position": 58,
-            "movement": 0
+            "position": 57,
+            "movement": 1
           }
         ]
       },
@@ -2041,8 +2038,8 @@ export const liveCharts: LiveRelease[] = [
           {
             "country": "UG",
             "name": "Uganda",
-            "position": 86,
-            "movement": 2
+            "position": 89,
+            "movement": -1
           }
         ]
       },
@@ -2165,234 +2162,6 @@ export const liveCharts: LiveRelease[] = [
     "kind": "album"
   },
   {
-    "title": "23",
-    "platforms": [
-      {
-        "platform": "Apple Music",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "NG",
-            "name": "Nigeria",
-            "position": 13,
-            "movement": 2
-          },
-          {
-            "country": "SL",
-            "name": "Sierra Leone",
-            "position": 58,
-            "movement": -11
-          },
-          {
-            "country": "UG",
-            "name": "Uganda",
-            "position": 63,
-            "movement": -7
-          },
-          {
-            "country": "GH",
-            "name": "Ghana",
-            "position": 67,
-            "movement": 0
-          },
-          {
-            "country": "LR",
-            "name": "Liberia",
-            "position": 73,
-            "movement": 6
-          },
-          {
-            "country": "KE",
-            "name": "Kenya",
-            "position": 83,
-            "movement": -1
-          },
-          {
-            "country": "GM",
-            "name": "Gambia",
-            "position": 89,
-            "movement": 7
-          },
-          {
-            "country": "CM",
-            "name": "Cameroon",
-            "position": 120,
-            "movement": -11
-          },
-          {
-            "country": "MW",
-            "name": "Malawi",
-            "position": 136,
-            "movement": 23
-          },
-          {
-            "country": "BJ",
-            "name": "Benin",
-            "position": 194,
-            "movement": null,
-            "status": "new"
-          }
-        ]
-      },
-      {
-        "platform": "Spotify",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "NG",
-            "name": "Nigeria",
-            "position": 32,
-            "movement": -3
-          }
-        ]
-      },
-      {
-        "platform": "iTunes",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "NG",
-            "name": "Nigeria",
-            "position": 124,
-            "movement": null,
-            "status": "new"
-          }
-        ]
-      },
-      {
-        "platform": "Shazam",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "NG",
-            "name": "Nigeria",
-            "position": 9,
-            "movement": 0
-          }
-        ]
-      }
-    ],
-    "kind": "song"
-  },
-  {
-    "title": "Last Last",
-    "platforms": [
-      {
-        "platform": "iTunes",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "GM",
-            "name": "Gambia",
-            "position": 17,
-            "movement": 0
-          },
-          {
-            "country": "BF",
-            "name": "Burkina Faso",
-            "position": 19,
-            "movement": 1
-          },
-          {
-            "country": "SZ",
-            "name": "Swaziland",
-            "position": 25,
-            "movement": -1
-          },
-          {
-            "country": "DM",
-            "name": "Dominica",
-            "position": 26,
-            "movement": 0
-          },
-          {
-            "country": "NE",
-            "name": "Niger",
-            "position": 35,
-            "movement": 0
-          },
-          {
-            "country": "BW",
-            "name": "Botswana",
-            "position": 81,
-            "movement": 5
-          },
-          {
-            "country": "UG",
-            "name": "Uganda",
-            "position": 85,
-            "movement": 2
-          },
-          {
-            "country": "NG",
-            "name": "Nigeria",
-            "position": 95,
-            "movement": null,
-            "status": "new"
-          }
-        ]
-      },
-      {
-        "platform": "Apple Music",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "BF",
-            "name": "Burkina Faso",
-            "position": 25,
-            "movement": 29
-          },
-          {
-            "country": "CV",
-            "name": "Cape Verde",
-            "position": 94,
-            "movement": null,
-            "status": "new"
-          }
-        ]
-      },
-      {
-        "platform": "Spotify",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "NG",
-            "name": "Nigeria",
-            "position": 144,
-            "movement": 2
-          }
-        ]
-      },
-      {
-        "platform": "YouTube",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "NG",
-            "name": "Nigeria",
-            "position": 96,
-            "movement": null,
-            "status": "re"
-          }
-        ]
-      },
-      {
-        "platform": "Deezer",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "JM",
-            "name": "Jamaica",
-            "position": 42,
-            "movement": null,
-            "status": "new"
-          }
-        ]
-      }
-    ],
-    "kind": "song"
-  },
-  {
     "title": "Ginger",
     "platforms": [
       {
@@ -2477,6 +2246,201 @@ export const liveCharts: LiveRelease[] = [
             "name": "Mali",
             "position": 191,
             "movement": -39
+          }
+        ]
+      }
+    ],
+    "kind": "song"
+  },
+  {
+    "title": "23",
+    "platforms": [
+      {
+        "platform": "Apple Music",
+        "numberOnes": 0,
+        "entries": [
+          {
+            "country": "NG",
+            "name": "Nigeria",
+            "position": 13,
+            "movement": 2
+          },
+          {
+            "country": "SL",
+            "name": "Sierra Leone",
+            "position": 58,
+            "movement": -11
+          },
+          {
+            "country": "UG",
+            "name": "Uganda",
+            "position": 63,
+            "movement": -7
+          },
+          {
+            "country": "GH",
+            "name": "Ghana",
+            "position": 67,
+            "movement": 0
+          },
+          {
+            "country": "LR",
+            "name": "Liberia",
+            "position": 73,
+            "movement": 6
+          },
+          {
+            "country": "KE",
+            "name": "Kenya",
+            "position": 83,
+            "movement": -1
+          },
+          {
+            "country": "GM",
+            "name": "Gambia",
+            "position": 89,
+            "movement": 7
+          },
+          {
+            "country": "CM",
+            "name": "Cameroon",
+            "position": 120,
+            "movement": -11
+          },
+          {
+            "country": "MW",
+            "name": "Malawi",
+            "position": 136,
+            "movement": 23
+          },
+          {
+            "country": "BJ",
+            "name": "Benin",
+            "position": 194,
+            "movement": null,
+            "status": "new"
+          }
+        ]
+      },
+      {
+        "platform": "Spotify",
+        "numberOnes": 0,
+        "entries": [
+          {
+            "country": "NG",
+            "name": "Nigeria",
+            "position": 32,
+            "movement": -3
+          }
+        ]
+      },
+      {
+        "platform": "Shazam",
+        "numberOnes": 0,
+        "entries": [
+          {
+            "country": "NG",
+            "name": "Nigeria",
+            "position": 11,
+            "movement": -2
+          }
+        ]
+      }
+    ],
+    "kind": "song"
+  },
+  {
+    "title": "Last Last",
+    "platforms": [
+      {
+        "platform": "iTunes",
+        "numberOnes": 0,
+        "entries": [
+          {
+            "country": "GM",
+            "name": "Gambia",
+            "position": 17,
+            "movement": 0
+          },
+          {
+            "country": "SZ",
+            "name": "Swaziland",
+            "position": 24,
+            "movement": 1
+          },
+          {
+            "country": "DM",
+            "name": "Dominica",
+            "position": 26,
+            "movement": 0
+          },
+          {
+            "country": "BF",
+            "name": "Burkina Faso",
+            "position": 27,
+            "movement": -8
+          },
+          {
+            "country": "NE",
+            "name": "Niger",
+            "position": 35,
+            "movement": 0
+          },
+          {
+            "country": "BW",
+            "name": "Botswana",
+            "position": 84,
+            "movement": 2
+          },
+          {
+            "country": "UG",
+            "name": "Uganda",
+            "position": 88,
+            "movement": -1
+          }
+        ]
+      },
+      {
+        "platform": "Apple Music",
+        "numberOnes": 0,
+        "entries": [
+          {
+            "country": "BF",
+            "name": "Burkina Faso",
+            "position": 22,
+            "movement": 40
+          },
+          {
+            "country": "CV",
+            "name": "Cape Verde",
+            "position": 94,
+            "movement": null,
+            "status": "new"
+          }
+        ]
+      },
+      {
+        "platform": "Spotify",
+        "numberOnes": 0,
+        "entries": [
+          {
+            "country": "NG",
+            "name": "Nigeria",
+            "position": 144,
+            "movement": 2
+          }
+        ]
+      },
+      {
+        "platform": "YouTube",
+        "numberOnes": 0,
+        "entries": [
+          {
+            "country": "NG",
+            "name": "Nigeria",
+            "position": 96,
+            "movement": null,
+            "status": "re"
           }
         ]
       }
@@ -2897,7 +2861,7 @@ export const liveCharts: LiveRelease[] = [
           {
             "country": "NG",
             "name": "Nigeria",
-            "position": 19,
+            "position": 36,
             "movement": null,
             "status": "new"
           }
@@ -2910,8 +2874,8 @@ export const liveCharts: LiveRelease[] = [
           {
             "country": "NG",
             "name": "Nigeria",
-            "position": 90,
-            "movement": -24
+            "position": 105,
+            "movement": -15
           }
         ]
       }
@@ -2970,8 +2934,8 @@ export const liveCharts: LiveRelease[] = [
           {
             "country": "NA",
             "name": "Namibia",
-            "position": 52,
-            "movement": -44
+            "position": 53,
+            "movement": -39
           }
         ]
       }
@@ -2988,8 +2952,8 @@ export const liveCharts: LiveRelease[] = [
           {
             "country": "BF",
             "name": "Burkina Faso",
-            "position": 17,
-            "movement": 0
+            "position": 25,
+            "movement": -8
           },
           {
             "country": "NE",
@@ -3000,14 +2964,14 @@ export const liveCharts: LiveRelease[] = [
           {
             "country": "BW",
             "name": "Botswana",
-            "position": 65,
-            "movement": 12
+            "position": 68,
+            "movement": 9
           },
           {
             "country": "UG",
             "name": "Uganda",
-            "position": 79,
-            "movement": 2
+            "position": 82,
+            "movement": -1
           }
         ]
       },
@@ -3035,104 +2999,19 @@ export const liveCharts: LiveRelease[] = [
     "kind": "song"
   },
   {
-    "title": "For My Hand",
-    "platforms": [
-      {
-        "platform": "iTunes",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "GH",
-            "name": "Ghana",
-            "position": 11,
-            "movement": -7
-          },
-          {
-            "country": "AI",
-            "name": "Anguilla",
-            "position": 33,
-            "movement": 11
-          },
-          {
-            "country": "BF",
-            "name": "Burkina Faso",
-            "position": 33,
-            "movement": 1
-          },
-          {
-            "country": "SZ",
-            "name": "Swaziland",
-            "position": 75,
-            "movement": -1
-          },
-          {
-            "country": "NG",
-            "name": "Nigeria",
-            "position": 109,
-            "movement": null,
-            "status": "new"
-          }
-        ]
-      }
-    ],
-    "kind": "song"
-  },
-  {
-    "title": "Alone",
-    "platforms": [
-      {
-        "platform": "iTunes",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "EE",
-            "name": "Estonia",
-            "position": 40,
-            "movement": null,
-            "status": "new"
-          },
-          {
-            "country": "NG",
-            "name": "Nigeria",
-            "position": 137,
-            "movement": -96
-          }
-        ]
-      },
-      {
-        "platform": "Spotify",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "NG",
-            "name": "Nigeria",
-            "position": 159,
-            "movement": 11
-          }
-        ]
-      },
-      {
-        "platform": "Shazam",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "NG",
-            "name": "Nigeria",
-            "position": 132,
-            "movement": -2
-          }
-        ]
-      }
-    ],
-    "kind": "song"
-  },
-  {
     "title": "Gbona",
     "platforms": [
       {
         "platform": "Apple Music",
         "numberOnes": 0,
         "entries": [
+          {
+            "country": "BF",
+            "name": "Burkina Faso",
+            "position": 80,
+            "movement": null,
+            "status": "new"
+          },
           {
             "country": "KE",
             "name": "Kenya",
@@ -3157,6 +3036,42 @@ export const liveCharts: LiveRelease[] = [
             "name": "Uganda",
             "position": 189,
             "movement": -33
+          }
+        ]
+      }
+    ],
+    "kind": "song"
+  },
+  {
+    "title": "For My Hand",
+    "platforms": [
+      {
+        "platform": "iTunes",
+        "numberOnes": 0,
+        "entries": [
+          {
+            "country": "GH",
+            "name": "Ghana",
+            "position": 28,
+            "movement": -22
+          },
+          {
+            "country": "BF",
+            "name": "Burkina Faso",
+            "position": 41,
+            "movement": -7
+          },
+          {
+            "country": "AI",
+            "name": "Anguilla",
+            "position": 44,
+            "movement": 0
+          },
+          {
+            "country": "SZ",
+            "name": "Swaziland",
+            "position": 73,
+            "movement": 1
           }
         ]
       }
@@ -3198,8 +3113,8 @@ export const liveCharts: LiveRelease[] = [
           {
             "country": "NG",
             "name": "Nigeria",
-            "position": 87,
-            "movement": 3
+            "position": 93,
+            "movement": -6
           }
         ]
       }
@@ -3207,23 +3122,17 @@ export const liveCharts: LiveRelease[] = [
     "kind": "song"
   },
   {
-    "title": "WE PRAY",
+    "title": "Alone",
     "platforms": [
       {
-        "platform": "Shazam",
+        "platform": "Spotify",
         "numberOnes": 0,
         "entries": [
           {
-            "country": "ES",
-            "name": "Spain",
-            "position": 178,
-            "movement": 10
-          },
-          {
-            "country": "BG",
-            "name": "Bulgaria",
-            "position": 182,
-            "movement": -20
+            "country": "NG",
+            "name": "Nigeria",
+            "position": 159,
+            "movement": 11
           }
         ]
       },
@@ -3232,10 +3141,23 @@ export const liveCharts: LiveRelease[] = [
         "numberOnes": 0,
         "entries": [
           {
-            "country": "BN",
-            "name": "Brunei Darussalam",
-            "position": 40,
-            "movement": -10
+            "country": "EE",
+            "name": "Estonia",
+            "position": 44,
+            "movement": null,
+            "status": "new"
+          }
+        ]
+      },
+      {
+        "platform": "Shazam",
+        "numberOnes": 0,
+        "entries": [
+          {
+            "country": "NG",
+            "name": "Nigeria",
+            "position": 133,
+            "movement": -1
           }
         ]
       }
@@ -3300,62 +3222,29 @@ export const liveCharts: LiveRelease[] = [
     "kind": "song"
   },
   {
-    "title": "Common Person",
+    "title": "WE PRAY",
     "platforms": [
-      {
-        "platform": "YouTube",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "NG",
-            "name": "Nigeria",
-            "position": 54,
-            "movement": null,
-            "status": "re"
-          }
-        ]
-      },
       {
         "platform": "iTunes",
         "numberOnes": 0,
         "entries": [
           {
-            "country": "NG",
-            "name": "Nigeria",
-            "position": 122,
-            "movement": null,
-            "status": "new"
-          }
-        ]
-      }
-    ],
-    "kind": "song"
-  },
-  {
-    "title": "Location",
-    "platforms": [
-      {
-        "platform": "Apple Music",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "UG",
-            "name": "Uganda",
-            "position": 141,
-            "movement": 36
+            "country": "BN",
+            "name": "Brunei Darussalam",
+            "position": 46,
+            "movement": -14
           }
         ]
       },
       {
-        "platform": "iTunes",
+        "platform": "Shazam",
         "numberOnes": 0,
         "entries": [
           {
-            "country": "AE",
-            "name": "United Arab Emirates",
-            "position": 67,
-            "movement": null,
-            "status": "new"
+            "country": "ES",
+            "name": "Spain",
+            "position": 130,
+            "movement": 48
           }
         ]
       }
@@ -3394,6 +3283,56 @@ export const liveCharts: LiveRelease[] = [
     "kind": "song"
   },
   {
+    "title": "Location",
+    "platforms": [
+      {
+        "platform": "Apple Music",
+        "numberOnes": 0,
+        "entries": [
+          {
+            "country": "UG",
+            "name": "Uganda",
+            "position": 141,
+            "movement": 36
+          }
+        ]
+      },
+      {
+        "platform": "iTunes",
+        "numberOnes": 0,
+        "entries": [
+          {
+            "country": "AE",
+            "name": "United Arab Emirates",
+            "position": 88,
+            "movement": null,
+            "status": "new"
+          }
+        ]
+      }
+    ],
+    "kind": "song"
+  },
+  {
+    "title": "Common Person",
+    "platforms": [
+      {
+        "platform": "YouTube",
+        "numberOnes": 0,
+        "entries": [
+          {
+            "country": "NG",
+            "name": "Nigeria",
+            "position": 54,
+            "movement": null,
+            "status": "re"
+          }
+        ]
+      }
+    ],
+    "kind": "song"
+  },
+  {
     "title": "Rollercoaster",
     "platforms": [
       {
@@ -3422,7 +3361,7 @@ export const liveCharts: LiveRelease[] = [
           {
             "country": "NG",
             "name": "Nigeria",
-            "position": 17,
+            "position": 33,
             "movement": null,
             "status": "new"
           }
@@ -3441,45 +3380,7 @@ export const liveCharts: LiveRelease[] = [
           {
             "country": "NG",
             "name": "Nigeria",
-            "position": 26,
-            "movement": null,
-            "status": "new"
-          }
-        ]
-      }
-    ],
-    "kind": "song"
-  },
-  {
-    "title": "Heaven's Gate",
-    "platforms": [
-      {
-        "platform": "Deezer",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "JM",
-            "name": "Jamaica",
-            "position": 73,
-            "movement": null,
-            "status": "new"
-          }
-        ]
-      }
-    ],
-    "kind": "song"
-  },
-  {
-    "title": "Love",
-    "platforms": [
-      {
-        "platform": "Deezer",
-        "numberOnes": 0,
-        "entries": [
-          {
-            "country": "NG",
-            "name": "Nigeria",
-            "position": 86,
+            "position": 45,
             "movement": null,
             "status": "new"
           }
@@ -3553,8 +3454,8 @@ export const liveCharts: LiveRelease[] = [
           {
             "country": "SZ",
             "name": "Swaziland",
-            "position": 63,
-            "movement": 0
+            "position": 62,
+            "movement": 1
           }
         ]
       }
@@ -3626,8 +3527,26 @@ export const liveCharts: LiveRelease[] = [
           {
             "country": "NG",
             "name": "Nigeria",
-            "position": 171,
-            "movement": -13
+            "position": 160,
+            "movement": 6
+          }
+        ]
+      }
+    ],
+    "kind": "album"
+  },
+  {
+    "title": "On a Spaceship",
+    "platforms": [
+      {
+        "platform": "iTunes",
+        "numberOnes": 0,
+        "entries": [
+          {
+            "country": "NG",
+            "name": "Nigeria",
+            "position": 199,
+            "movement": -3
           }
         ]
       }

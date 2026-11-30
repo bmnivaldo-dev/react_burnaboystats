@@ -129,7 +129,7 @@
       "extractor": "youtubeViews",
       "kind": "drift",
       "threshold": 0.001,
-      "baseline": 1466875570,
+      "baseline": 1467905667,
       "live": true,
       "sanity": {
         "maxJump": 0.1,
@@ -147,7 +147,7 @@
         }
       ],
       "lastChanged": "2026-11-30",
-      "lastSeenValue": 1466875570,
+      "lastSeenValue": 1467905667,
       "lastSeenAt": "2026-11-30"
     },
     {
@@ -159,7 +159,7 @@
       "match": "Last Last [Official Music Video]",
       "kind": "drift",
       "threshold": 0.005,
-      "baseline": 371700875,
+      "baseline": 372564524,
       "live": true,
       "sanity": {
         "maxJump": 0.2,
@@ -177,9 +177,9 @@
           "describes": "displayed YouTube views on /music/last-last"
         }
       ],
-      "lastChanged": "2026-11-25",
-      "lastSeenValue": 372083660,
-      "lastSeenAt": "2026-11-27",
+      "lastChanged": "2026-11-30",
+      "lastSeenValue": 372564524,
+      "lastSeenAt": "2026-11-30",
       "stalenessDays": 45
     },
     {
@@ -210,8 +210,8 @@
         }
       ],
       "lastChanged": "2026-11-25",
-      "lastSeenValue": 314851241,
-      "lastSeenAt": "2026-11-27",
+      "lastSeenValue": 315079774,
+      "lastSeenAt": "2026-11-30",
       "stalenessDays": 60
     },
     {
@@ -223,7 +223,7 @@
       "match": "On The Low [Official Music Video]",
       "kind": "drift",
       "threshold": 0.005,
-      "baseline": 493733118,
+      "baseline": 494700013,
       "live": true,
       "sanity": {
         "maxJump": 0.2,
@@ -241,9 +241,9 @@
           "describes": "displayed YouTube views on /music/on-the-low"
         }
       ],
-      "lastChanged": "2026-11-25",
-      "lastSeenValue": 494157112,
-      "lastSeenAt": "2026-11-27",
+      "lastChanged": "2026-11-30",
+      "lastSeenValue": 494700013,
+      "lastSeenAt": "2026-11-30",
       "stalenessDays": 45
     },
     {
@@ -274,8 +274,8 @@
         }
       ],
       "lastChanged": "2026-11-22",
-      "lastSeenValue": 121878375,
-      "lastSeenAt": "2026-11-27",
+      "lastSeenValue": 122066353,
+      "lastSeenAt": "2026-11-30",
       "stalenessDays": 30
     },
     {
@@ -305,8 +305,8 @@
         "max": 50000000000
       },
       "lastChanged": "2026-11-25",
-      "lastSeenValue": 3290976732,
-      "lastSeenAt": "2026-11-27",
+      "lastSeenValue": 3294631796,
+      "lastSeenAt": "2026-11-30",
       "stalenessDays": 21
     },
     {
