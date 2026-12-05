@@ -129,7 +129,7 @@
       "extractor": "youtubeViews",
       "kind": "drift",
       "threshold": 0.001,
-      "baseline": 1487842253,
+      "baseline": 1490363844,
       "live": true,
       "sanity": {
         "maxJump": 0.1,
@@ -147,7 +147,7 @@
         }
       ],
       "lastChanged": "2026-12-05",
-      "lastSeenValue": 1487842253,
+      "lastSeenValue": 1490363844,
       "lastSeenAt": "2026-12-05"
     },
     {
@@ -178,8 +178,8 @@
         }
       ],
       "lastChanged": "2026-11-30",
-      "lastSeenValue": 372945729,
-      "lastSeenAt": "2026-12-03",
+      "lastSeenValue": 373347671,
+      "lastSeenAt": "2026-12-05",
       "stalenessDays": 45
     },
     {
@@ -210,8 +210,8 @@
         }
       ],
       "lastChanged": "2026-11-25",
-      "lastSeenValue": 315267179,
-      "lastSeenAt": "2026-12-03",
+      "lastSeenValue": 315465849,
+      "lastSeenAt": "2026-12-05",
       "stalenessDays": 60
     },
     {
@@ -223,7 +223,7 @@
       "match": "On The Low [Official Music Video]",
       "kind": "drift",
       "threshold": 0.005,
-      "baseline": 494700013,
+      "baseline": 495664663,
       "live": true,
       "sanity": {
         "maxJump": 0.2,
@@ -241,9 +241,9 @@
           "describes": "displayed YouTube views on /music/on-the-low"
         }
       ],
-      "lastChanged": "2026-11-30",
-      "lastSeenValue": 495180871,
-      "lastSeenAt": "2026-12-03",
+      "lastChanged": "2026-12-05",
+      "lastSeenValue": 495664663,
+      "lastSeenAt": "2026-12-05",
       "stalenessDays": 45
     },
     {
@@ -274,8 +274,8 @@
         }
       ],
       "lastChanged": "2026-11-22",
-      "lastSeenValue": 122239077,
-      "lastSeenAt": "2026-12-03",
+      "lastSeenValue": 122415512,
+      "lastSeenAt": "2026-12-05",
       "stalenessDays": 30
     },
     {
@@ -305,8 +305,8 @@
         "max": 50000000000
       },
       "lastChanged": "2026-12-03",
-      "lastSeenValue": 3297911394,
-      "lastSeenAt": "2026-12-03",
+      "lastSeenValue": 3301179043,
+      "lastSeenAt": "2026-12-05",
       "stalenessDays": 21
     },
     {
