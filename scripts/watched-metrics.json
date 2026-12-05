@@ -98,7 +98,7 @@
       "extractor": "kworbTotalStreams",
       "kind": "drift",
       "threshold": 0.03,
-      "baseline": 11495058325,
+      "baseline": 11508731352,
       "note": "Auto-published daily. kworb's artist page undercounts featured credits, so a pipeline offset is added before the display string is written. RE-MEASURE THE OFFSET when the gap moves — it grows as featured songs accrue streams: +107,613,681 on 31 Jul 2026, +129,703,877 on 11 Aug 2026 (22,090,196 of drift in 11 days), each measured as tracked_total minus kworb's raw sum on the same day. Do NOT hand-edit the display instead; the offset is what keeps it tracking.",
       "live": true,
       "siteTargets": [
@@ -116,10 +116,10 @@
         "min": 5000000000,
         "max": 100000000000
       },
-      "lastChanged": "2026-12-03",
+      "lastChanged": "2026-12-05",
       "offset": 129703877,
-      "lastSeenValue": 11501705150,
-      "lastSeenAt": "2026-12-04"
+      "lastSeenValue": 11508731352,
+      "lastSeenAt": "2026-12-05"
     },
     {
       "id": "dai-dai-video-views",
@@ -129,7 +129,7 @@
       "extractor": "youtubeViews",
       "kind": "drift",
       "threshold": 0.001,
-      "baseline": 1486692515,
+      "baseline": 1487842253,
       "live": true,
       "sanity": {
         "maxJump": 0.1,
@@ -147,7 +147,7 @@
         }
       ],
       "lastChanged": "2026-12-05",
-      "lastSeenValue": 1486692515,
+      "lastSeenValue": 1487842253,
       "lastSeenAt": "2026-12-05"
     },
     {
@@ -337,8 +337,8 @@
         }
       ],
       "lastChanged": "2026-12-03",
-      "lastSeenValue": 627848014,
-      "lastSeenAt": "2026-12-04"
+      "lastSeenValue": 628078914,
+      "lastSeenAt": "2026-12-05"
     },
     {
       "id": "spotify-streams-on-the-low",
@@ -349,7 +349,7 @@
       "match": "On the Low",
       "kind": "drift",
       "threshold": 0.005,
-      "baseline": 445674361,
+      "baseline": 446559485,
       "live": true,
       "sanity": {
         "maxJump": 0.25,
@@ -367,9 +367,9 @@
           "describes": "Spotify streams on /music/on-the-low"
         }
       ],
-      "lastChanged": "2026-12-01",
-      "lastSeenValue": 446322867,
-      "lastSeenAt": "2026-12-04"
+      "lastChanged": "2026-12-05",
+      "lastSeenValue": 446559485,
+      "lastSeenAt": "2026-12-05"
     },
     {
       "id": "spotify-streams-ye",
@@ -399,8 +399,8 @@
         }
       ],
       "lastChanged": "2026-12-03",
-      "lastSeenValue": 347734737,
-      "lastSeenAt": "2026-12-04"
+      "lastSeenValue": 347896582,
+      "lastSeenAt": "2026-12-05"
     },
     {
       "id": "spotify-streams-city-boys",
@@ -430,8 +430,8 @@
         }
       ],
       "lastChanged": "2026-12-01",
-      "lastSeenValue": 298904337,
-      "lastSeenAt": "2026-12-04"
+      "lastSeenValue": 299027241,
+      "lastSeenAt": "2026-12-05"
     },
     {
       "id": "spotify-streams-wgft",
@@ -442,7 +442,7 @@
       "match": "wgft (feat. Burna Boy)",
       "kind": "drift",
       "threshold": 0.005,
-      "baseline": 346564064,
+      "baseline": 347678288,
       "live": true,
       "sanity": {
         "maxJump": 0.25,
@@ -460,9 +460,9 @@
           "describes": "Spotify streams on /music/wgft"
         }
       ],
-      "lastChanged": "2026-12-03",
-      "lastSeenValue": 347109641,
-      "lastSeenAt": "2026-12-04"
+      "lastChanged": "2026-12-05",
+      "lastSeenValue": 347678288,
+      "lastSeenAt": "2026-12-05"
     },
     {
       "id": "spotify-streams-alone",
@@ -492,8 +492,8 @@
         }
       ],
       "lastChanged": "2026-11-30",
-      "lastSeenValue": 222926999,
-      "lastSeenAt": "2026-12-04"
+      "lastSeenValue": 223036317,
+      "lastSeenAt": "2026-12-05"
     },
     {
       "id": "spotify-streams-23",
@@ -523,8 +523,8 @@
         }
       ],
       "lastChanged": "2026-11-30",
-      "lastSeenValue": 80074117,
-      "lastSeenAt": "2026-12-04"
+      "lastSeenValue": 80215908,
+      "lastSeenAt": "2026-12-05"
     },
     {
       "id": "spotify-streams-like-to-party",
@@ -554,8 +554,8 @@
         }
       ],
       "lastChanged": "2026-09-02",
-      "lastSeenValue": 11127626,
-      "lastSeenAt": "2026-12-04"
+      "lastSeenValue": 11134417,
+      "lastSeenAt": "2026-12-05"
     },
     {
       "id": "spotify-streams-rizzla",
@@ -585,8 +585,8 @@
         }
       ],
       "lastChanged": "2026-10-07",
-      "lastSeenValue": 3929047,
-      "lastSeenAt": "2026-12-04"
+      "lastSeenValue": 3930596,
+      "lastSeenAt": "2026-12-05"
     },
     {
       "id": "spotify-streams-boshe-nlo",
@@ -616,8 +616,8 @@
         }
       ],
       "lastChanged": "2026-11-13",
-      "lastSeenValue": 3895114,
-      "lastSeenAt": "2026-12-04"
+      "lastSeenValue": 3897459,
+      "lastSeenAt": "2026-12-05"
     },
     {
       "id": "spotify-streams-darko",
@@ -647,8 +647,8 @@
         }
       ],
       "lastChanged": "2026-11-21",
-      "lastSeenValue": 992111,
-      "lastSeenAt": "2026-12-04"
+      "lastSeenValue": 992149,
+      "lastSeenAt": "2026-12-05"
     },
     {
       "id": "spotify-streams-dai-dai",
@@ -658,7 +658,7 @@
       "extractor": "kworbSongStreams",
       "match": "Dai Dai",
       "kind": "peak",
-      "baseline": 607119626,
+      "baseline": 608719521,
       "live": true,
       "sanity": {
         "maxJump": 0.25,
@@ -676,9 +676,9 @@
           "describes": "Spotify streams for Dai Dai"
         }
       ],
-      "lastChanged": "2026-12-04",
-      "lastSeenValue": 607119626,
-      "lastSeenAt": "2026-12-04"
+      "lastChanged": "2026-12-05",
+      "lastSeenValue": 608719521,
+      "lastSeenAt": "2026-12-05"
     },
     {
       "id": "spotify-streams-tatata",
@@ -708,8 +708,8 @@
         }
       ],
       "lastChanged": "2026-11-19",
-      "lastSeenValue": 71110718,
-      "lastSeenAt": "2026-12-04"
+      "lastSeenValue": 71151826,
+      "lastSeenAt": "2026-12-05"
     },
     {
       "id": "spotify-streams-smoke",
@@ -739,8 +739,8 @@
         }
       ],
       "lastChanged": "2026-11-19",
-      "lastSeenValue": 4015234,
-      "lastSeenAt": "2026-12-04"
+      "lastSeenValue": 4020548,
+      "lastSeenAt": "2026-12-05"
     }
   ]
 }
