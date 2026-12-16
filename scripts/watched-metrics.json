@@ -68,7 +68,7 @@
       "field": "rank",
       "kind": "rank",
       "threshold": 1,
-      "baseline": 120,
+      "baseline": 121,
       "note": "Global rank by Spotify monthly listeners (lower is better). Auto-published hourly; displayed on /records/by-the-numbers.",
       "live": true,
       "sanity": {
@@ -86,9 +86,9 @@
           "describes": "global listeners rank"
         }
       ],
-      "lastChanged": "2026-12-15",
-      "lastSeenValue": 120,
-      "lastSeenAt": "2026-12-15"
+      "lastChanged": "2026-12-16",
+      "lastSeenValue": 121,
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "spotify-total-streams",
@@ -129,7 +129,7 @@
       "extractor": "youtubeViews",
       "kind": "drift",
       "threshold": 0.001,
-      "baseline": 1531782225,
+      "baseline": 1535140031,
       "live": true,
       "sanity": {
         "maxJump": 0.1,
@@ -146,9 +146,9 @@
           "describes": "displayed view count (whole millions) on /dai-dai"
         }
       ],
-      "lastChanged": "2026-12-15",
-      "lastSeenValue": 1531782225,
-      "lastSeenAt": "2026-12-15"
+      "lastChanged": "2026-12-16",
+      "lastSeenValue": 1535140031,
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "yt-views-last-last",
