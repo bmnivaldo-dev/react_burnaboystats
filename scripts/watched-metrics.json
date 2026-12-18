@@ -129,7 +129,7 @@
       "extractor": "youtubeViews",
       "kind": "drift",
       "threshold": 0.001,
-      "baseline": 1545208455,
+      "baseline": 1546217547,
       "live": true,
       "sanity": {
         "maxJump": 0.1,
@@ -147,7 +147,7 @@
         }
       ],
       "lastChanged": "2026-12-18",
-      "lastSeenValue": 1545208455,
+      "lastSeenValue": 1546217547,
       "lastSeenAt": "2026-12-18"
     },
     {
