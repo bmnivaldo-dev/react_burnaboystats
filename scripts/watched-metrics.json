@@ -68,7 +68,7 @@
       "field": "rank",
       "kind": "rank",
       "threshold": 1,
-      "baseline": 121,
+      "baseline": 122,
       "note": "Global rank by Spotify monthly listeners (lower is better). Auto-published hourly; displayed on /records/by-the-numbers.",
       "live": true,
       "sanity": {
@@ -86,9 +86,9 @@
           "describes": "global listeners rank"
         }
       ],
-      "lastChanged": "2026-12-16",
-      "lastSeenValue": 121,
-      "lastSeenAt": "2026-12-16"
+      "lastChanged": "2026-12-19",
+      "lastSeenValue": 122,
+      "lastSeenAt": "2026-12-19"
     },
     {
       "id": "spotify-total-streams",
@@ -129,7 +129,7 @@
       "extractor": "youtubeViews",
       "kind": "drift",
       "threshold": 0.001,
-      "baseline": 1546217547,
+      "baseline": 1546785712,
       "live": true,
       "sanity": {
         "maxJump": 0.1,
@@ -146,9 +146,9 @@
           "describes": "displayed view count (whole millions) on /dai-dai"
         }
       ],
-      "lastChanged": "2026-12-18",
-      "lastSeenValue": 1546217547,
-      "lastSeenAt": "2026-12-18"
+      "lastChanged": "2026-12-19",
+      "lastSeenValue": 1546785712,
+      "lastSeenAt": "2026-12-19"
     },
     {
       "id": "yt-views-last-last",
@@ -159,7 +159,7 @@
       "match": "Last Last [Official Music Video]",
       "kind": "drift",
       "threshold": 0.005,
-      "baseline": 374696757,
+      "baseline": 375592152,
       "live": true,
       "sanity": {
         "maxJump": 0.2,
@@ -177,9 +177,9 @@
           "describes": "displayed YouTube views on /music/last-last"
         }
       ],
-      "lastChanged": "2026-12-13",
-      "lastSeenValue": 375148760,
-      "lastSeenAt": "2026-12-16",
+      "lastChanged": "2026-12-19",
+      "lastSeenValue": 375592152,
+      "lastSeenAt": "2026-12-19",
       "stalenessDays": 45
     },
     {
@@ -191,7 +191,7 @@
       "match": "Ye [Official Music Video]",
       "kind": "drift",
       "threshold": 0.005,
-      "baseline": 315668459,
+      "baseline": 316569970,
       "live": true,
       "sanity": {
         "maxJump": 0.2,
@@ -209,9 +209,9 @@
           "describes": "displayed YouTube views on /music/ye"
         }
       ],
-      "lastChanged": "2026-12-08",
-      "lastSeenValue": 316325268,
-      "lastSeenAt": "2026-12-16",
+      "lastChanged": "2026-12-19",
+      "lastSeenValue": 316569970,
+      "lastSeenAt": "2026-12-19",
       "stalenessDays": 60
     },
     {
@@ -242,8 +242,8 @@
         }
       ],
       "lastChanged": "2026-12-16",
-      "lastSeenValue": 497839073,
-      "lastSeenAt": "2026-12-16",
+      "lastSeenValue": 498495969,
+      "lastSeenAt": "2026-12-19",
       "stalenessDays": 45
     },
     {
@@ -274,8 +274,8 @@
         }
       ],
       "lastChanged": "2026-12-08",
-      "lastSeenValue": 123206080,
-      "lastSeenAt": "2026-12-16",
+      "lastSeenValue": 123418965,
+      "lastSeenAt": "2026-12-19",
       "stalenessDays": 30
     },
     {
@@ -286,7 +286,7 @@
       "extractor": "kworbYouTubeTotal",
       "kind": "drift",
       "threshold": 0.001,
-      "baseline": 3307607142,
+      "baseline": 3318512278,
       "note": "Cumulative views across every Burna Boy video — a milestone figure as it climbs.",
       "live": true,
       "siteTargets": [
@@ -304,9 +304,9 @@
         "min": 1000000000,
         "max": 50000000000
       },
-      "lastChanged": "2026-12-11",
-      "lastSeenValue": 3314784823,
-      "lastSeenAt": "2026-12-16",
+      "lastChanged": "2026-12-19",
+      "lastSeenValue": 3318512278,
+      "lastSeenAt": "2026-12-19",
       "stalenessDays": 21
     },
     {
