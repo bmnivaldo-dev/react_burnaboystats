@@ -129,7 +129,7 @@
       "extractor": "youtubeViews",
       "kind": "drift",
       "threshold": 0.001,
-      "baseline": 1555737855,
+      "baseline": 1558854871,
       "live": true,
       "sanity": {
         "maxJump": 0.1,
@@ -146,8 +146,8 @@
           "describes": "displayed view count (whole millions) on /dai-dai"
         }
       ],
-      "lastChanged": "2026-12-20",
-      "lastSeenValue": 1556283538,
+      "lastChanged": "2026-12-21",
+      "lastSeenValue": 1558854871,
       "lastSeenAt": "2026-12-21"
     },
     {
@@ -178,8 +178,8 @@
         }
       ],
       "lastChanged": "2026-12-19",
-      "lastSeenValue": 375592152,
-      "lastSeenAt": "2026-12-19",
+      "lastSeenValue": 376044459,
+      "lastSeenAt": "2026-12-21",
       "stalenessDays": 45
     },
     {
@@ -210,8 +210,8 @@
         }
       ],
       "lastChanged": "2026-12-19",
-      "lastSeenValue": 316569970,
-      "lastSeenAt": "2026-12-19",
+      "lastSeenValue": 316808638,
+      "lastSeenAt": "2026-12-21",
       "stalenessDays": 60
     },
     {
@@ -223,7 +223,7 @@
       "match": "On The Low [Official Music Video]",
       "kind": "drift",
       "threshold": 0.005,
-      "baseline": 497839073,
+      "baseline": 499155208,
       "live": true,
       "sanity": {
         "maxJump": 0.2,
@@ -241,9 +241,9 @@
           "describes": "displayed YouTube views on /music/on-the-low"
         }
       ],
-      "lastChanged": "2026-12-16",
-      "lastSeenValue": 498495969,
-      "lastSeenAt": "2026-12-19",
+      "lastChanged": "2026-12-21",
+      "lastSeenValue": 499155208,
+      "lastSeenAt": "2026-12-21",
       "stalenessDays": 45
     },
     {
@@ -255,7 +255,7 @@
       "match": "City Boys [Official Music Video]",
       "kind": "drift",
       "threshold": 0.005,
-      "baseline": 122590948,
+      "baseline": 123610424,
       "live": true,
       "sanity": {
         "maxJump": 0.2,
@@ -273,9 +273,9 @@
           "describes": "displayed YouTube views on /music/city-boys"
         }
       ],
-      "lastChanged": "2026-12-08",
-      "lastSeenValue": 123418965,
-      "lastSeenAt": "2026-12-19",
+      "lastChanged": "2026-12-21",
+      "lastSeenValue": 123610424,
+      "lastSeenAt": "2026-12-21",
       "stalenessDays": 30
     },
     {
@@ -305,8 +305,8 @@
         "max": 50000000000
       },
       "lastChanged": "2026-12-19",
-      "lastSeenValue": 3318512278,
-      "lastSeenAt": "2026-12-19",
+      "lastSeenValue": 3322152893,
+      "lastSeenAt": "2026-12-21",
       "stalenessDays": 21
     },
     {
