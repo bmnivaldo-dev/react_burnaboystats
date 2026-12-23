@@ -118,8 +118,8 @@
       },
       "lastChanged": "2026-12-22",
       "offset": 129703877,
-      "lastSeenValue": 11625366433,
-      "lastSeenAt": "2026-12-22"
+      "lastSeenValue": 11631749264,
+      "lastSeenAt": "2026-12-23"
     },
     {
       "id": "dai-dai-video-views",
@@ -129,7 +129,7 @@
       "extractor": "youtubeViews",
       "kind": "drift",
       "threshold": 0.001,
-      "baseline": 1564818148,
+      "baseline": 1565641824,
       "live": true,
       "sanity": {
         "maxJump": 0.1,
@@ -147,7 +147,7 @@
         }
       ],
       "lastChanged": "2026-12-23",
-      "lastSeenValue": 1564818148,
+      "lastSeenValue": 1565641824,
       "lastSeenAt": "2026-12-23"
     },
     {
@@ -337,8 +337,8 @@
         }
       ],
       "lastChanged": "2026-12-21",
-      "lastSeenValue": 631881420,
-      "lastSeenAt": "2026-12-22"
+      "lastSeenValue": 632105938,
+      "lastSeenAt": "2026-12-23"
     },
     {
       "id": "spotify-streams-on-the-low",
@@ -368,8 +368,8 @@
         }
       ],
       "lastChanged": "2026-12-22",
-      "lastSeenValue": 450622763,
-      "lastSeenAt": "2026-12-22"
+      "lastSeenValue": 450860986,
+      "lastSeenAt": "2026-12-23"
     },
     {
       "id": "spotify-streams-ye",
@@ -380,7 +380,7 @@
       "match": "Ye",
       "kind": "drift",
       "threshold": 0.005,
-      "baseline": 349579401,
+      "baseline": 350621576,
       "live": true,
       "sanity": {
         "maxJump": 0.25,
@@ -398,9 +398,9 @@
           "describes": "Spotify streams on /music/ye"
         }
       ],
-      "lastChanged": "2026-12-16",
-      "lastSeenValue": 350474281,
-      "lastSeenAt": "2026-12-22"
+      "lastChanged": "2026-12-23",
+      "lastSeenValue": 350621576,
+      "lastSeenAt": "2026-12-23"
     },
     {
       "id": "spotify-streams-city-boys",
@@ -430,8 +430,8 @@
         }
       ],
       "lastChanged": "2026-12-17",
-      "lastSeenValue": 301090433,
-      "lastSeenAt": "2026-12-22"
+      "lastSeenValue": 301203107,
+      "lastSeenAt": "2026-12-23"
     },
     {
       "id": "spotify-streams-wgft",
@@ -442,7 +442,7 @@
       "match": "wgft (feat. Burna Boy)",
       "kind": "drift",
       "threshold": 0.005,
-      "baseline": 355898835,
+      "baseline": 356774891,
       "live": true,
       "sanity": {
         "maxJump": 0.25,
@@ -460,9 +460,9 @@
           "describes": "Spotify streams on /music/wgft"
         }
       ],
-      "lastChanged": "2026-12-21",
-      "lastSeenValue": 356320451,
-      "lastSeenAt": "2026-12-22"
+      "lastChanged": "2026-12-23",
+      "lastSeenValue": 356774891,
+      "lastSeenAt": "2026-12-23"
     },
     {
       "id": "spotify-streams-alone",
@@ -492,8 +492,8 @@
         }
       ],
       "lastChanged": "2026-12-19",
-      "lastSeenValue": 224931051,
-      "lastSeenAt": "2026-12-22"
+      "lastSeenValue": 225055867,
+      "lastSeenAt": "2026-12-23"
     },
     {
       "id": "spotify-streams-23",
@@ -523,8 +523,8 @@
         }
       ],
       "lastChanged": "2026-12-22",
-      "lastSeenValue": 82635947,
-      "lastSeenAt": "2026-12-22"
+      "lastSeenValue": 82778956,
+      "lastSeenAt": "2026-12-23"
     },
     {
       "id": "spotify-streams-like-to-party",
@@ -554,8 +554,8 @@
         }
       ],
       "lastChanged": "2026-09-02",
-      "lastSeenValue": 11249969,
-      "lastSeenAt": "2026-12-22"
+      "lastSeenValue": 11257063,
+      "lastSeenAt": "2026-12-23"
     },
     {
       "id": "spotify-streams-rizzla",
@@ -585,8 +585,8 @@
         }
       ],
       "lastChanged": "2026-12-20",
-      "lastSeenValue": 3954011,
-      "lastSeenAt": "2026-12-22"
+      "lastSeenValue": 3955290,
+      "lastSeenAt": "2026-12-23"
     },
     {
       "id": "spotify-streams-boshe-nlo",
@@ -616,8 +616,8 @@
         }
       ],
       "lastChanged": "2026-11-13",
-      "lastSeenValue": 3934192,
-      "lastSeenAt": "2026-12-22"
+      "lastSeenValue": 3936226,
+      "lastSeenAt": "2026-12-23"
     },
     {
       "id": "spotify-streams-darko",
@@ -647,8 +647,8 @@
         }
       ],
       "lastChanged": "2026-12-14",
-      "lastSeenValue": 992862,
-      "lastSeenAt": "2026-12-22"
+      "lastSeenValue": 992927,
+      "lastSeenAt": "2026-12-23"
     },
     {
       "id": "spotify-streams-dai-dai",
@@ -658,7 +658,7 @@
       "extractor": "kworbSongStreams",
       "match": "Dai Dai",
       "kind": "peak",
-      "baseline": 633600198,
+      "baseline": 635007123,
       "live": true,
       "sanity": {
         "maxJump": 0.25,
@@ -676,9 +676,9 @@
           "describes": "Spotify streams for Dai Dai"
         }
       ],
-      "lastChanged": "2026-12-22",
-      "lastSeenValue": 633600198,
-      "lastSeenAt": "2026-12-22"
+      "lastChanged": "2026-12-23",
+      "lastSeenValue": 635007123,
+      "lastSeenAt": "2026-12-23"
     },
     {
       "id": "spotify-streams-tatata",
@@ -708,8 +708,8 @@
         }
       ],
       "lastChanged": "2026-12-15",
-      "lastSeenValue": 71752119,
-      "lastSeenAt": "2026-12-22"
+      "lastSeenValue": 71784570,
+      "lastSeenAt": "2026-12-23"
     },
     {
       "id": "spotify-streams-smoke",
@@ -739,8 +739,8 @@
         }
       ],
       "lastChanged": "2026-12-12",
-      "lastSeenValue": 4093803,
-      "lastSeenAt": "2026-12-22"
+      "lastSeenValue": 4097583,
+      "lastSeenAt": "2026-12-23"
     }
   ]
 }
