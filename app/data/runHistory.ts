@@ -2325,6 +2325,24 @@ export const runHistory: RunPoint[] = [
     "release": "Korin",
     "platform": "Shazam",
     "position": 36
+  },
+  {
+    "date": "2026-12-24",
+    "release": "Dai Dai",
+    "platform": "Spotify",
+    "position": 152
+  },
+  {
+    "date": "2026-12-24",
+    "release": "Hello",
+    "platform": "Shazam",
+    "position": 131
+  },
+  {
+    "date": "2026-12-24",
+    "release": "Korin",
+    "platform": "Shazam",
+    "position": 36
   }
 ];
 
