@@ -129,7 +129,7 @@
       "extractor": "youtubeViews",
       "kind": "drift",
       "threshold": 0.001,
-      "baseline": 1580179161,
+      "baseline": 1581556758,
       "live": true,
       "sanity": {
         "maxJump": 0.1,
@@ -146,9 +146,9 @@
           "describes": "displayed view count (whole millions) on /dai-dai"
         }
       ],
-      "lastChanged": "2026-12-25",
-      "lastSeenValue": 1580179161,
-      "lastSeenAt": "2026-12-25"
+      "lastChanged": "2026-12-26",
+      "lastSeenValue": 1581556758,
+      "lastSeenAt": "2026-12-26"
     },
     {
       "id": "yt-views-last-last",
