@@ -15,4 +15,4 @@
 export const DAI_DAI_VIDEO_VIEWS = "1582M";
 
 // Total Spotify streams for "Dai Dai" — same live pipeline as the video count.
-export const DAI_DAI_SPOTIFY_STREAMS = "638M";
+export const DAI_DAI_SPOTIFY_STREAMS = "639M";

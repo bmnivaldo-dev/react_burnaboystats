@@ -8,4 +8,4 @@ export const spotifyFollowersDisplay = "17.33M";
 
 // Burna Boy's global rank by Spotify monthly listeners (lower is better).
 // One home for the figure; auto-updated hourly by the live stats bot.
-export const spotifyGlobalRank = "133";
+export const spotifyGlobalRank = "134";
