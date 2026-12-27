@@ -2372,7 +2372,7 @@ export const runHistory: RunPoint[] = [
     "date": "2026-12-27",
     "release": "Korin",
     "platform": "Shazam",
-    "position": 49
+    "position": 68
   }
 ];
 
