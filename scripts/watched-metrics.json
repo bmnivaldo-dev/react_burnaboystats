@@ -68,7 +68,7 @@
       "field": "rank",
       "kind": "rank",
       "threshold": 1,
-      "baseline": 134,
+      "baseline": 139,
       "note": "Global rank by Spotify monthly listeners (lower is better). Auto-published hourly; displayed on /records/by-the-numbers.",
       "live": true,
       "sanity": {
@@ -86,9 +86,9 @@
           "describes": "global listeners rank"
         }
       ],
-      "lastChanged": "2026-12-26",
-      "lastSeenValue": 134,
-      "lastSeenAt": "2026-12-26"
+      "lastChanged": "2026-12-27",
+      "lastSeenValue": 139,
+      "lastSeenAt": "2026-12-27"
     },
     {
       "id": "spotify-total-streams",
@@ -147,8 +147,8 @@
         }
       ],
       "lastChanged": "2026-12-26",
-      "lastSeenValue": 1586573784,
-      "lastSeenAt": "2026-12-26"
+      "lastSeenValue": 1587335775,
+      "lastSeenAt": "2026-12-27"
     },
     {
       "id": "yt-views-last-last",
@@ -178,8 +178,8 @@
         }
       ],
       "lastChanged": "2026-12-24",
-      "lastSeenValue": 376503470,
-      "lastSeenAt": "2026-12-24",
+      "lastSeenValue": 377155658,
+      "lastSeenAt": "2026-12-27",
       "stalenessDays": 45
     },
     {
@@ -210,8 +210,8 @@
         }
       ],
       "lastChanged": "2026-12-19",
-      "lastSeenValue": 317045234,
-      "lastSeenAt": "2026-12-24",
+      "lastSeenValue": 317340520,
+      "lastSeenAt": "2026-12-27",
       "stalenessDays": 60
     },
     {
@@ -223,7 +223,7 @@
       "match": "On The Low [Official Music Video]",
       "kind": "drift",
       "threshold": 0.005,
-      "baseline": 499827866,
+      "baseline": 500696834,
       "live": true,
       "sanity": {
         "maxJump": 0.2,
@@ -241,9 +241,9 @@
           "describes": "displayed YouTube views on /music/on-the-low"
         }
       ],
-      "lastChanged": "2026-12-24",
-      "lastSeenValue": 499827866,
-      "lastSeenAt": "2026-12-24",
+      "lastChanged": "2026-12-27",
+      "lastSeenValue": 500696834,
+      "lastSeenAt": "2026-12-27",
       "stalenessDays": 45
     },
     {
@@ -274,8 +274,8 @@
         }
       ],
       "lastChanged": "2026-12-21",
-      "lastSeenValue": 123808176,
-      "lastSeenAt": "2026-12-24",
+      "lastSeenValue": 124069016,
+      "lastSeenAt": "2026-12-27",
       "stalenessDays": 30
     },
     {
@@ -305,8 +305,8 @@
         "max": 50000000000
       },
       "lastChanged": "2026-12-24",
-      "lastSeenValue": 3325799368,
-      "lastSeenAt": "2026-12-24",
+      "lastSeenValue": 3330449520,
+      "lastSeenAt": "2026-12-27",
       "stalenessDays": 21
     },
     {
