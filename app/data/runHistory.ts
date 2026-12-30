@@ -2402,7 +2402,7 @@ export const runHistory: RunPoint[] = [
     "date": "2026-12-30",
     "release": "Dai Dai",
     "platform": "Spotify",
-    "position": 83
+    "position": 85
   },
   {
     "date": "2026-12-30",
